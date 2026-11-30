@@ -19,7 +19,7 @@
 
 *~3,000 lines · 35 files · 7 dependencies · 0 Docker containers*
 
-[Framework Comparison →](https://inematds.github.io/antidote/)
+[Framework Comparison →](https://linnoff88-dev.github.io/arckhe-antidote/)
 
 </div>
 
@@ -62,7 +62,7 @@ Você recebe a resposta no Telegram
 
 ```bash
 # Clone
-git clone https://github.com/inematds/antidote.git
+git clone https://github.com/linnoff88-dev/arckhe-antidote.git
 cd antidote
 
 # Inicia tudo: cria venv, instala dependências, roda o wizard
@@ -388,6 +388,6 @@ class MyChannel(BaseChannel):
 
 **~3,000 linhas · 35 arquivos · 7 dependências · 0 containers Docker**
 
-[Ver análise completa de frameworks →](https://inematds.github.io/antidote/)
+[Ver análise completa de frameworks →](https://linnoff88-dev.github.io/arckhe-antidote/)
 
 </div>

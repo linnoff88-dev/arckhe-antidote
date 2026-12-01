@@ -5,7 +5,7 @@
 > A purpose-built Python AI assistant for personal use. Runs on Mac, talks via Telegram, remembers everything, has a defined personality. Built from scratch (~3,000 lines), designed around 18 features, ships with 3 on day one.
 >
 > **Owner**: Mark Kashef
-> **Location**: `/Users/marwankashef/Desktop/YouTube/OpenClaw Antidote/antidote/`
+> **Location**: `/Users/marwankashef/Desktop/YouTube/OpenClaw Antidote/arckhe-antidote/`
 > **Repo**: `github.com/earlyaidopters/antidote` (private)
 > **Reference repos**: Same parent directory (openclaw, zeroclaw, nanoclaw, nanobot, picoclaw, ironclaw, tinyclaw, agent-zero, awesome-openclaw)
 > **Full analysis**: `FRAMEWORK-DEEP-DIVE.md` and `my-framework-ingredients.md` in parent directory
